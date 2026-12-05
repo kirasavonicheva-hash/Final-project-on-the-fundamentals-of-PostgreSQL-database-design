@@ -1,6 +1,7 @@
 -- Задание 1, JOIN, цепочка из трёх таблиц
 -- Связи: orders.customer_id и customers.id, order_items.order_id и orders.id,
 -- order_items.product_id и products.id.
+
 SELECT c.name AS customer, o.order_number, p.name AS product, oi.quantity
 FROM orders o
 JOIN customers c ON o.customer_id = c.id
