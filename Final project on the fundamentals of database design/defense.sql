@@ -2,6 +2,7 @@
 -- Но мне кажеться с моими навыками она обонкротиться...
 -- 1.Что я сделала это транзакцию с COMMIT, BEGIN начали а COMMIT сохранил всё разом.
 -- Если между ними что-то сломается к сожелению ничего не сохранится.
+
 BEGIN;
 
 INSERT INTO orders (order_number, customer_id, subtotal, discount, total, payment_method, channel)
